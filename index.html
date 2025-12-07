@@ -126,24 +126,5 @@ Always learning, always building.</p>
      <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
      <script src="https://formspree.io/js/formbutton-v1.min.js" defer></script>
      <script src="/js/typing-effect.js"></script>
-     <script>
-        document.getElementById("contactForm").addEventListener("submit", async (e) => {
-  e.preventDefault();
-
-  const data = {
-    name: document.getElementById("name").value,
-    email: document.getElementById("email").value,
-    message: document.getElementById("message").value
-  };
-
-  await fetch("https://formspree.io/f/xdkqdavy", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(data)
-  });
-
-  alert("Mensagem enviada!");
-});
-        </script>
 </body>
 </html>
